@@ -11,13 +11,7 @@ title: Orga Team
 Wir sind:
 Felix, Franzi, Johannes, David, Muriel, Doro, Maxi, Kay, Nane, Chris, Flo B., Sarah, Flo K., Paulina, Sabrina, Kim, Stephan, Freddy, Christian, Emilia, Alina, Anna, Jana, Stephi, Lea, Sören.
 
-<img src="/img/pages/orga/team_2.png" alt="Hauptorga" style={{ width: "80%" }} />
-<img src="/img/pages/orga/team_4.png" alt="Hauptorga" style={{ width: "80%" }}  />
-<img src="/img/pages/orga/team_5.png" alt="Hauptorga" style={{ width: "80%" }}  />
-<img src="/img/pages/orga/team_6.png" alt="Hauptorga" style={{ width: "80%" }}  />
-<img src="/img/pages/orga/team_3.png" alt="Hauptorga" style={{ width: "80%" }}  />
-<img src="/img/pages/orga/team_1.png" alt="Hauptorga" style={{ width: "80%" }}  />
-<img src="/img/pages/orga/team_7.png" alt="Hauptorga" style={{ width: "80%" }}  />
+<img src="/img/pages/orga/orga_2026.png" alt="Orga-Team 2026 vor dem Zielbogen" style={{ width: "80%" }} />
 
 <!-- 
 
