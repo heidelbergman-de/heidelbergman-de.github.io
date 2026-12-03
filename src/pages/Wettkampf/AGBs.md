@@ -10,7 +10,7 @@ Aus Gründen der besseren Lesbarkeit und Verständlichkeit wird im Folgenden die
 
 2.  Zugelassen sind für den Einzelwettbewerb alle, die im Veranstaltungsjahr 18 Jahre alt werden und alle, die älter sind. Für die Staffelwettbewerbe gelten die Altersgrenzen aus der Ausschreibung. Teilnehmer unter 18 Jahren benötigen die unterschriebene Einverständniserklärung eines Erziehungsberechtigten. Eine Vereinsmitgliedschaft ist nicht erforderlich.
 
-3.  Für den Nikar4Kids-Lauf (200m) sind Kinder mit den Jahrgängen 2020-2023 zugelassen. Für den Nikar4Kids-Lauf (400m) sind Kinder mit den Jahrgängen 2016-2019 zugelassen.
+3.  Zum Nikar4Kids-Lauf 1 über eine Distanz von 200 m sind Kinder der Geburtsjahrgänge zugelassen, die im jeweiligen Veranstaltungsjahr das 3. Lebensjahr vollenden und höchstens 6 Jahre alt werden. Zum Nikar4Kids-Lauf 2 über eine Distanz von 400 m sind Kinder der Geburtsjahrgänge zugelassen, die im jeweiligen Veranstaltungsjahr das 7. Lebensjahr vollenden und höchstens 10 Jahre alt werden. Maßgeblich für die Zuordnung zu den jeweiligen Altersklassen ist das Geburtsjahr.
 
 4.  Jeder Teilnehmer verpflichtet sich zur Teilnahme an der Wettkampfbesprechung im Vorfeld des Wettkampfes.
 
