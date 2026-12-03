@@ -76,6 +76,29 @@ body {
   width: auto;
 }
 
+/* Between the mobile breakpoint (996px) and ~1100px the navbar items don't
+   fit at the default spacing (title gets cut off, dropdown arrows wrap). */
+@media (min-width: 997px) and (max-width: 1100px) {
+  .navbar {
+    --ifm-navbar-item-padding-horizontal: 0.5rem;
+  }
+
+  .navbar__brand {
+    margin-right: 0.5rem;
+  }
+}
+
+/* Very narrow phones: keep the full title visible next to the logo. */
+@media (max-width: 359px) {
+  .navbar__brand {
+    margin-right: 0;
+  }
+
+  .navbar__title {
+    font-size: 0.85rem;
+  }
+}
+
 .navbar-sidebar__brand {
   background-color: #92a0dc;
 }

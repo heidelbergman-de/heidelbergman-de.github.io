@@ -17,13 +17,8 @@ const floatingDivs = [
   // },
   {
     img_path: "img/startpage/header/s03.png",
-    headline: (
-      <>
-        Wettkampf
-        <br />
-        besprechung
-      </>
-    ),
+    // Soft hyphen: breaks as "Wettkampf-besprechung" only when the card is narrow.
+    headline: "Wettkampf­besprechung",
     text: "Zur Wettkampfbesprechung...",
     button_text: "Infos",
     button_link: "/misc/Wettkampfbesprechung.pdf",
@@ -118,7 +113,23 @@ export default function HomepageHeader() {
   );
 
   return (
-    <header>
+    <header className={styles.header}>
+      <video
+        className={styles.headerBackgroundVideo}
+        autoPlay
+        loop
+        muted
+        playsInline
+        aria-hidden="true"
+        poster="img/header/no_img.jpg"
+      >
+        <source src="vids/hdtri_short.webm" type="video/webm" />
+        <source
+          src="https://github.com/heidelbergman-de/heidelbergman-de.github.io/raw/main/static/vids/HDMan_teaser.webm"
+          type="video/webm"
+        />
+      </video>
+
       <div className={styles.headerBackground}>
         <div className={styles.headerImageContainer}>
           <img
@@ -147,20 +158,6 @@ export default function HomepageHeader() {
           ))}
         </div>
       </div>
-
-      <video
-        className={styles.headerBackgroundVideo}
-        autoPlay
-        loop
-        muted
-        poster="img/header/no_img.jpg"
-      >
-        <source src="vids/hdtri_short.webm" type="video/webm" />
-        <source
-          src="https://github.com/heidelbergman-de/heidelbergman-de.github.io/raw/main/static/vids/HDMan_teaser.webm"
-          type="video/webm"
-        />
-      </video>
     </header>
   );
 }
