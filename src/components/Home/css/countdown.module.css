@@ -38,3 +38,19 @@
   margin: 0;
   text-align: center;
 }
+
+/* Small phones: keep the four boxes inside the header's side padding. */
+@media (max-width: 400px) {
+  .showCounter {
+    margin: 0.25rem 0;
+    padding: 0.25rem;
+  }
+
+  .countdownDiv {
+    padding: 0 0.35rem;
+  }
+
+  .showCounterSpan {
+    font-size: 0.65rem;
+  }
+}

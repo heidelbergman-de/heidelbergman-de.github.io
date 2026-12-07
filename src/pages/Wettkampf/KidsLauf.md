@@ -5,7 +5,7 @@ title: Nikar4Kids-Lauf
 ## Nikar4Kids-Lauf 
 \
 \
-Der 2. Nikar4Kids-Lauf findet im Rahmen des 32. Heidelberg Triathlons by Aėra statt. 
+Der 3. Nikar4Kids-Lauf findet im Rahmen des 33. Heidelberg Triathlons by Aėra statt. 
 
 Es wird für viele Sportler und deren Begleitung also ein besonderer, sportlicher Tag. So auch sicher für Euch, Eure Eltern und Freunde, die Euch hoffentlich alle fleißig anfeuern kommen. Ihr dürft so schnell laufen, wie ihr wollt und könnt - es geht ausschließlich um den Spaß am Laufen. Eine Zeitmessung findet nicht statt. 
 <br/>
@@ -14,28 +14,28 @@ Es wird für viele Sportler und deren Begleitung also ein besonderer, sportliche
 ### Anmeldung und Startgeld  
 
 
-Nikar4Kids Lauf 1: ca. 400m für Kinder der Jahrgänge 2016-2019 
+Nikar4Kids Lauf 1: ca. 200 m für Kinder der Jahrgänge 2021-2024 
 
-Nikar4Kids Lauf 2: ca. 200 m für Kinder der Jahrgänge 2020-2023 
+Nikar4Kids Lauf 2: ca. 400 m für Kinder der Jahrgänge 2017-2020 
 
 Startgeld: € 5 
 
-Hier gehts zur Anmeldung: [https://heidelberg-triathlon-2026.racepedia.de/](https://heidelberg-triathlon-2026.racepedia.de/)
+Hier gehts zur Anmeldung: [https://heidelberg-triathlon-2027.racepedia.de/](https://heidelberg-triathlon-2027.racepedia.de/)
 <br/>
 
 ### Ablauf
 
 Kommt am  
 
--   Samstag, 25.07.2026 von 16:00 - 18:00 Uhr  
+-   Samstag, 24.07.2027 von 16:00 - 18:00 Uhr  
 
--   Sonntag, 26.07.2026 von 08:00 - 10:00 Uhr 
+-   Sonntag, 25.07.2027 von 08:00 - 10:00 Uhr 
 
 um Eure Startnummern an der Startnummernausgabe  auf der Neckarwiese abzuholen. Es wartet auch eine Überraschung auf Euch! 
 
 Am Samstagabend ab 18 Uhr findet unsere  Pasta Party  supported  by Falk  statt. Kommt und genießt Pasta mit leckeren Soßen, kühle Getränke und eine schöne sportliche Stimmung.
 
-#### Zeitplan am Sonntag, 26.07.2026
+#### Zeitplan am Sonntag, 25.07.2027
 
 Am Sonntag treffen wir uns alle pünktlich ab 10:15 am Spielplatz **Neckarwiese**. 
 
@@ -53,4 +53,4 @@ Begleitung: Eltern dürfen den 200m-Lauf gerne mitlaufen, wenn nötig.  
 
 Für unsere aller Sicherheit, achtet bitte auf die Durchsagen vor Ort und folgt den Anweisungen der Helferinnen und Helfer! 
 
-Bei Fragen könnt ihr euch jederzeit an unser Orga-Team wenden. Einen Nikar4Kids-Infostand findet Ihr am Sonntag, 26.07. auch auf unserer Expo.
+Bei Fragen könnt ihr euch jederzeit an unser Orga-Team wenden. Einen Nikar4Kids-Infostand findet Ihr am Sonntag, 25.07. auch auf unserer Expo.

@@ -24,8 +24,8 @@ Hier könnt ihr die Athleten anfeuern, ihnen zujubeln und sie auf ihrem Weg zum 
 
 Feuert an der Klingenteichstraße die Athleten an der **Bergwertung** an! 
 
-Hier könnt ihr die Athleten auf ihrem Weg zum Königstuhl anfeuern und ihnen die nötige Motivation geben, um am steilen Anstiege alles zu geben.
-Die Alethen kommen hier zweimal vorbei, also habt ihr die Möglichkeit, sie gleich doppelt anzufeuern.
+Hier könnt ihr die Athleten auf ihrem Weg zum Königstuhl anfeuern und ihnen die nötige Motivation geben, um am steilen Anstieg alles zu geben.
+Die Athleten kommen hier zweimal vorbei, also habt ihr die Möglichkeit, sie gleich doppelt anzufeuern.
 
 📍 Klingenteichstraße 10-12, 69117 Heidelberg. 🗺️ [Google Maps](https://maps.app.goo.gl/nE3AEk5aeX6f1XUA9) 🗺️ . 
 <br/>
@@ -36,7 +36,7 @@ Die Alethen kommen hier zweimal vorbei, also habt ihr die Möglichkeit, sie glei
 Gebt bei der letzten Disziplin nochmal alles und feuert die Athleten auf dem Weg zum Philosophenweg an der **Fanzone** an!
 
 Kurz vorm Philosophenweg könnt ihr die Athleten anfeuern und ihnen die nötige Motivation geben, um die letzten Kilometer zu bewältigen. 
-Auch hier habt ihr die Möglichkeit, die Athleten mehrmals anzufeuern, und ihnen auf dem Hin- und Rückweg nochmal richtig Motivation für die letzen Kilometer zu geben.
+Auch hier habt ihr die Möglichkeit, die Athleten mehrmals anzufeuern, und ihnen auf dem Hin- und Rückweg nochmal richtig Motivation für die letzten Kilometer zu geben.
 Hier wartet auch ein Percussion-Band auf euch, das euch mit Trommeln und Rhythmus unterstützt 🎉🥁🥳.
 
 📍 Bergstraße 1, 69120 Heidelberg. 🗺️ [Google Maps](https://maps.app.goo.gl/mWfWJrzdQFumaCX99) 🗺️ .
@@ -47,7 +47,7 @@ Hier wartet auch ein Percussion-Band auf euch, das euch mit Trommeln und Rhythmu
 ### Start- und Zielbereich
 
 Im Zielbereich könnt ihr die Athleten auf den letzten Metern beim Zieleinlauf anfeuern und ihnen zujubeln. 
-Diese Jahr haben wir möglichst viele Zuschauerplätze geschaffen, damit ihr die Athleten Rund um den Zieleinlauf auf den letzten Metern anfeuern könnt.
+Wir haben möglichst viele Zuschauerplätze geschaffen, damit ihr die Athleten Rund um den Zieleinlauf auf den letzten Metern anfeuern könnt.
 Danach könnt ihr die Athleten im Zielbereich empfangen, zusammen auf die Triathlon-Expo gehen, und euch an einem der vielen Stände und Foodtrucks stärken.
 Auch hier ist für Musik und Stimmung gesorgt. 
 

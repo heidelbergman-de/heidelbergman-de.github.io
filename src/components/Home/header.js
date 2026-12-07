@@ -15,14 +15,21 @@ const floatingDivs = [
   //   button_text: "Anmeldung",
   //   button_link: "https://heidelbergman2024.racepedia.de/",
   // },
+  // {
+  //   img_path: "img/startpage/header/s03.png",
+  //   // Soft hyphen: breaks as "Wettkampf-besprechung" only when the card is narrow.
+  //   headline: "Wettkampf­besprechung",
+  //   text: "Zur Wettkampfbesprechung...",
+  //   button_text: "Infos",
+  //   button_link: "/misc/Wettkampfbesprechung.pdf",
+  //   isStaticFile: true,
+  // },
   {
     img_path: "img/startpage/header/s03.png",
-    // Soft hyphen: breaks as "Wettkampf-besprechung" only when the card is narrow.
-    headline: "Wettkampf­besprechung",
-    text: "Zur Wettkampfbesprechung...",
-    button_text: "Infos",
-    button_link: "/misc/Wettkampfbesprechung.pdf",
-    isStaticFile: true,
+    headline: "Ergebnisse",
+    text: "Die Ergebnisse des letzten Heidelberg Triathlon...",
+    button_text: "Ergebnisse",
+    button_link: "/Wettkampf/Ergebnisse/",
   },
   {
     img_path: "img/startpage/header/s01.png",
@@ -31,13 +38,6 @@ const floatingDivs = [
     button_text: "Strecke",
     button_link: "/Strecke/Uebersicht",
   },
-  // {
-  //   img_path: "img/startpage/header/s02.png",
-  //   headline: "Ergebnisse",
-  //   text: "Die Ergebnisse des letzten HEIDELBERGMAN...",
-  //   button_text: "Ergebnisse",
-  //   button_link: "/Wettkampf/Ergebnisse/",
-  // },
   {
     img_path: "img/startpage/header/s02.png",
     headline: "Fotos",
@@ -89,16 +89,17 @@ export default function HomepageHeader() {
 
   const HDLogo = siteConfig.customFields.HDLogo;
 
-  const targetDate = new Date("2026-01-01T09:00:00.000Z").getTime();
+  // Anmelde-Start: 01.01.2027, 10:00 Uhr (MEZ = UTC+1)
+  const targetDate = new Date("2027-01-01T09:00:00.000Z").getTime();
 
   const anmeldeButton = (
     <div className={styles.buttons}>
       <div className={styles.button}>
         <Link
           className={`button button--primary button--lg  ${styles.floatingHeaderDivButtonStyle}`}
-          to="https://heidelberg-triathlon-2026.racepedia.de/ergebnisse"
+          to="https://heidelberg-triathlon-2027.racepedia.de/"
         >
-          Ergebnisse
+          Anmeldung
         </Link>
       </div>
       {/* <div className={styles.button}>
@@ -140,17 +141,15 @@ export default function HomepageHeader() {
         </div>
 
         <h1 className={styles.headerTagline}> Sonntag, 25. Juli 2027</h1>
-        {/* <h3 className={styles.headerSubTagline}>
-          Anmelde-Start: 01.01.2026 10:00
+        <h3 className={styles.headerSubTagline}>
+          Anmelde-Start: 01.01.2027, 10:00 Uhr
         </h3>
 
         <CountdownTimer
           targetDate={targetDate}
           text=""
           expiredNotice={anmeldeButton}
-        /> */}
-
-        {anmeldeButton}
+        />
 
         <div className={styles.floatingHeaderDivGroup}>
           {floatingDivs.map((div, index) => (

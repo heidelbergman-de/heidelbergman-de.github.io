@@ -18,7 +18,7 @@ Die Ergebnisse der letzten Jahre finden Sie hier:
 <br/>
 
 #### Ergebnis Archiv 
-Die Ergebnisse der Jahre 1990 bis 2022 finden Sie hier: \
+Die Ergebnisse aller Jahre seit 1990 finden Sie hier: \
 [Archiv](/Wettkampf/ErgebnisArchiv)
 <br/>
 <br/>
@@ -38,6 +38,7 @@ Auf der neuen Strecke seit 2005:
 <br/>
 | **Jahr** | **Siegerinnen**                   | **Sieger**                  | **Bemerkungen**                                        |
 | -------- | --------------------------------- | --------------------------- | ------------------------------------------------------ |
+| 2026     | Valerie Moser                     | Jakob Breinlinger           |                                                        |
 | 2025     | Valerie Moser                     | Jakob Breinlinger           |                                                        |
 | 2024     | Valerie Moser                     | Gregor Payet                | David Breinlinger schnellster mit Streckenrekord DQ (rechts Überholen)      |
 | 2023     |                                   |                             | Ausgefallen                                            |

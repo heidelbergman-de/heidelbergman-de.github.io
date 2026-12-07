@@ -103,7 +103,7 @@ Der Heidelberg-Triathlon wird vom SV Nikar Heidelberg organisiert. Ihr habt Frag
 
 - **Allgemeine Anfragen:** [info@heidelberg-triathlon.de](mailto:info@heidelberg-triathlon.de)
 - **Haupt-Organisatoren:** [hauptorga@heidelberg-triathlon.de](mailto:hauptorga@heidelberg-triathlon.de)
-- **Öffentlichkeitsarbeit, Homepage, Social-Medial:** [social@heidelberg-triathlon.de](mailto:social@heidelberg-triathlon.de)
+- **Öffentlichkeitsarbeit, Homepage, Social Media:** [social@heidelberg-triathlon.de](mailto:social@heidelberg-triathlon.de)
 - **Wechselzone & Zielbereich:** [wechsel@heidelberg-triathlon.de](mailto:wechsel@heidelberg-triathlon.de)
 - **Schwimmen:** [schwimmen@heidelberg-triathlon.de](mailto:schwimmen@heidelberg-triathlon.de)
 - **Radfahren:** [radfahren@heidelberg-triathlon.de](mailto:radfahren@heidelberg-triathlon.de)

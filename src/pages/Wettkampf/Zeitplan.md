@@ -8,11 +8,11 @@ title: Zeitplan
 
 Der vorläufige Zeitplan für das Wettkampfwochenende ist wie folgt:
 
-**Samstag** (25.07.2026) :
+**Samstag** (24.07.2027) :
 - **17-19 Uhr:** Ausgabe Startunterlagen (Expo-Bereich am Zelt des SV Nikar)
 - **18 Uhr:** Pasta Party
 
-**Sonntag** (26.07.2026) :
+**Sonntag** (25.07.2027) :
 - **6:30 – 8:00 Uhr:** Ausgabe der Startunterlagen (Expo-Bereich am Zelt des SV Nikar)
 - **6:45 – 8:15 Uhr:** Check-In (Wechselzone)
 - **8:30 – 8:45 Uhr:** Wettkampfbesprechung (Wechselzone) – **Teilnahmepflicht!**

@@ -24,7 +24,7 @@ Aus Gründen der besseren Lesbarkeit und Verständlichkeit wird im Folgenden die
 
 **§ 3 Vertragsschluss**
 
-1.  Die Anmeldung, die die verbindliche Zusage des Teilnehmers an der Veranstaltung darstellt, ist nur über das Anmeldeformular der ONLINE-Anmeldung unter https://www.heidelberg-triathlon.de möglich. Die Anmeldung für den Nikar4Kinds-Lauf ist auch am Wettkampftag vor Ort möglich.
+1.  Die Anmeldung, die die verbindliche Zusage des Teilnehmers an der Veranstaltung darstellt, ist nur über das Anmeldeformular der ONLINE-Anmeldung unter https://www.heidelberg-triathlon.de möglich. Die Anmeldung für den Nikar4Kids-Lauf ist auch am Wettkampftag vor Ort möglich.
 
 2.  Jeder Teilnehmer kann nur sich selbst einmal anmelden. Doppelte Anmeldungen werden nicht akzeptiert.
 

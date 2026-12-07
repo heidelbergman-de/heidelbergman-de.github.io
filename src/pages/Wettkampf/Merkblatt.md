@@ -219,6 +219,6 @@ title: Merkblatt
 **Merch**
 
 -   NEW ARRIVAL: Eine kleine Auswahl an Heidelberg Triathlon Merch
-    Produkten findet ihr bei dem Stand unseres Partners YelloGreen.
+    Produkten findet ihr bei dem Stand unseres Partners YellowGreen.
     Schaut gerne vorbei und sichert euch ein Andenken an den Heidelberg
-    Triathlon 2025.
+    Triathlon.

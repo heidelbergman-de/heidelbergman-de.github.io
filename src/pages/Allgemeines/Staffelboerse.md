@@ -6,7 +6,7 @@ title: Staffelbörse
 
 # Staffelbörse
 
-Viel Spaß! Die Staffelbörse kommt nächtes Jahr wieder!
+Die Staffelbörse kommt bald wieder!
 
 <!-- Hey, willst du beim Heidelberg-Triathlon mitmachen, aber dir fehlt noch ein Team? Oder bist du auf der Suche nach einem Teammitglied? Dann fülle hier einfach das Formular aus und wir helfen dir, ein passendes Team zu finden:
 [Hier geht es zum Formular](https://docs.google.com/forms/d/e/1FAIpQLSdh-3-0YDYKgNiR9CqnvFIxb4aIIvyV_xc6D_cMlGNAjfOYPw/viewform)

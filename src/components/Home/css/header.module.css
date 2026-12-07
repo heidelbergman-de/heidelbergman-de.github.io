@@ -87,6 +87,14 @@
   text-shadow: var(--shadow-text);
 }
 
+.headerSubTagline {
+  font-size: clamp(1rem, min(2.6vh, 4.5vw), 1.75rem);
+  line-height: 1.2;
+  margin: 0;
+  text-align: center;
+  text-shadow: var(--shadow-text);
+}
+
 .buttons {
   display: flex;
   flex-wrap: wrap;

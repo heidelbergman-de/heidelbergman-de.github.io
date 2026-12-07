@@ -36,12 +36,8 @@ const config = {
       "classic",
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
-        docs: {
-          sidebarPath: require.resolve("./sidebars.js"),
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          // editUrl: 'https://github.com/heidelbergman-de/heidelbergman-de.github.io/tree/main',
-        },
+        // Docs-Plugin wird nicht genutzt (alle Seiten liegen unter src/pages).
+        docs: false,
         blog: false,
         // blog: {
         //   blogSidebarCount: "ALL",
@@ -116,7 +112,7 @@ const config = {
             },
             {
               label: "Anmeldung",
-              to: "https://heidelberg-triathlon-2026.racepedia.de/",
+              to: "https://heidelberg-triathlon-2027.racepedia.de/",
             },
             // {
             //   label: "Anmeldung",

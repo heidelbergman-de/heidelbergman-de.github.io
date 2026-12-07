@@ -6,15 +6,15 @@ title: Schwimmstrecke
 
 # Schwimmen
 
-Die Schwimmstrecke ist insgesamt circa 1700 Meter lang. 
+Die Schwimmstrecke ist insgesamt circa 1600 Meter lang. 
 Der Start erfolgt zwischen der Staustufe Heidelberg und dem Hackteufel – also etwas östlich der alten Brücke. Kurz vor der Staustufe Heidelberg geht es vom Neckarmünzplatz aus in den Neckar. 
-Nach dem Start geht es circa 1700 Meter neckarabwärts – vorbei an der Alten Brücke und der Theodor-Heuss-Brücke. Der Schwimmausstieg befindet sich wieder direkt am Neckarufer, etwa 50m nach der Wasserschachtel.
+Nach dem Start geht es circa 1600 Meter neckarabwärts – vorbei an der Alten Brücke und der Theodor-Heuss-Brücke. Der Schwimmausstieg befindet sich wieder direkt am Neckarufer, etwa 50m nach der Wasserschachtel.
 
 ![Schwimmstart](/img/pages/strecke/Schwimmstrecke.png)
 
 
 
-Der Schwimmstart wird in diesem Jahr erneut in zwei Stufen erfolgen. 
+Der Schwimmstart erfolgt in zwei Stufen. 
 
 In der ersten Gruppe starten die sog. Top-100 in einem Massenstart. 
 
