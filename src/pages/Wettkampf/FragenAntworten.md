@@ -35,10 +35,13 @@ title: Fragen und Antworten
 **Antwort:** Dann hast du dich auch zweimal angemeldet. Schreib uns eine Mail und wir gehen auf Ursachenforschung.
 
 **Frage:** Ich möchte mich abmelden. Wie geht das?  \
-**Antwort:** Du schreibst uns eine kurze Mail an [anmeldung@heidelberg-triathlon.de](mailto:anmeldung@heidelberg-triathlon.de) und teilst uns das einfach mit. Wenn du das Umbuchungsrecht mit dazu gebucht hattest kannst du unter Vorlage eines Attests deinen Start um ein Jahr verschieben. Andernfalls ist nur eine Umbuchung auf eine andere Person möglich. Eine Erstattung ist ausgeschlossen. Unter Anmeldung/Ausschreibung sind Fristen und Bedingungen aufgeführt. 
+**Antwort:** Innerhalb von 7 Tagen nach deiner Online-Anmeldung, spätestens aber bis zum Online-Anmeldeschluss, kannst du kostenfrei zurücktreten. Schreib uns dazu eine kurze Mail an [anmeldung@heidelberg-triathlon.de](mailto:anmeldung@heidelberg-triathlon.de). Danach wird das Startgeld grundsätzlich nicht mehr erstattet – du kannst deinen Startplatz aber über die Startplatzbörse weitergeben (siehe nächste Frage). Wenn du das Verschieberecht gebucht hast, kannst du deinen Start aus gesundheitlichen Gründen mit einem ärztlichen Attest einmalig auf die Folgeveranstaltung verschieben. Alle Fristen und Bedingungen findest du in der [Ausschreibung](/Wettkampf/Ausschreibung).
 
-**Frage:** Ich möchte mich ummelden oder Daten ändern. Wie geht das?  \
-**Antwort:** Ihr schreibt uns eine kurze Mail an [anmeldung@heidelberg-triathlon.de](mailto:anmeldung@heidelberg-triathlon.de) und teilt uns das einfach mit. Unter Anmeldung/Ausschreibung sind Fristen und Bedingungen aufgeführt.
+**Frage:** Ich kann nicht starten. Kann ich meinen Startplatz an jemand anderen weitergeben?  \
+**Antwort:** Ja, über die Startplatzbörse, sobald der Wettbewerb ausgebucht ist. Den Link dazu bekommen alle Angemeldeten per Mail. Dein Startplatz wird dann öffentlich im Meldeportal angeboten und kann nicht für eine bestimmte Person reserviert werden – wer zuerst bucht, übernimmt ihn. Wird dein Startplatz übernommen, bekommst du dein Startgeld abzüglich 20 € Ummeldegebühr spätestens 14 Tage nach der Veranstaltung zurück. Vorbestellte Finisher-Shirts und ein gebuchtes Verschieberecht werden nicht erstattet. Findet sich niemand, bleibt deine Anmeldung bestehen. Die Startplatzbörse kann bis zum Online-Anmeldeschluss genutzt werden.
+
+**Frage:** Ich möchte meine Daten ändern. Wie geht das?  \
+**Antwort:** Schreib uns eine kurze Mail an [anmeldung@heidelberg-triathlon.de](mailto:anmeldung@heidelberg-triathlon.de) und teil uns die Änderung mit.
 
 **Frage:** Der Meldeschluss ist vorüber, aber heute morgen fühle ich mich plötzlich top fit. Kann ich noch nachmelden?  \
 **Antwort:** Falls wir noch Plätze frei haben, geben wir das kurzfristig bekannt. I.d.R. könnt ihr dann am Samstag zur Startnummernausgabe vorbeikommen und Euch dort direkt anmelden. First come, first serve. Wir können diese Plätze nicht reservieren. Ist das Teilnehmerlimit erreicht, sind keine Nachmeldungen mehr möglich (s. [Ausschreibung](/Wettkampf/Ausschreibung)).

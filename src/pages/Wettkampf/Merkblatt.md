@@ -112,7 +112,7 @@ title: Merkblatt
 
 **Zeitmessung**
 
--   Die Zeitnahme erfolgt mit einem Transponder der Firma Racepedia, der
+-   Die Zeitnahme erfolgt mit einem Transponder der Firma time2finish, der
     zusammen mit einem Chipband beim Check-In ausgegeben wird. Der
     Transponder wird am linken Fußgelenk getragen.
 
