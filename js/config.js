@@ -1,94 +1,110 @@
-// By default, Klaro will load the config from  a global "klaroConfig" variable.
+// By default, Klaro will load the config from a global "klaroConfig" variable.
 // You can change this by specifying the "data-config" attribute on your
-// script take, e.g. like this:
+// script tag, e.g. like this:
 // <script src="klaro.js" data-config="myConfigVariableName" />
 // You can also disable auto-loading of the consent notice by adding
 // data-no-auto-load=true to the script tag.
 var klaroConfig = {
+  version: 1,
+
   // You can customize the ID of the DIV element that Klaro will create
   // when starting up. If undefined, Klaro will use 'klaro'.
   elementID: "klaro",
 
-  // How Klaro should store the user's preferences. It can be either 'cookies'
-  // or 'localStorage'. If undefined, Klaro will use cookies.
-  klaroStorage: "cookies",
+  // How Klaro should store the user's preferences. It can be either 'cookie'
+  // or 'localStorage'. If undefined, Klaro will use 'cookie'.
+  storageMethod: "cookie",
 
-  // You can customize the name of the cookie that Klaro uses for storing
-  // user consent decisions. If undefined, Klaro will use 'klaro'.
-  // cookieName: "HDManCookie",
+  // You can customize the name of the cookie/key that Klaro uses for storing
+  // user consent decisions.
+  storageName: "klaro",
 
   // You can also set a custom expiration time for the Klaro cookie.
   // By default, it will expire after 120 days.
   cookieExpiresAfterDays: 120,
 
-  // You can customize the name of the cookie that Klaro will use to
-  // store user consent. If undefined, Klaro will use 'klaro'.
-
   // Put a link to your privacy policy here (relative or absolute).
-  privacyPolicy: "/Datenschutz",
+  privacyPolicy: "/Datenschutz/",
 
   // Defines the default state for applications (true=enabled by default).
   default: false,
 
   // If "mustConsent" is set to true, Klaro will directly display the consent
   // manager modal and not allow the user to close it before having actively
-  // consented or declines the use of third-party apps.
+  // consented or declined the use of third-party apps.
   mustConsent: false,
 
-  // You can define the UI language directly here. If undefined, Klaro will
-  // use the value given in the global "lang" variable. If that does
-  // not exist, it will use the value given in the "lang" attribute of your
-  // HTML tag. If that also doesn't exist, it will use 'en'.
-  //lang: 'en',
+  // Show "Accept all" button in the modal and make the notice accept button
+  // accept all services instead of saving default (false) values.
+  acceptAll: true,
 
-  // You can overwrite existing translations and add translations for your
-  // app descriptions and purposes. See `src/translations.yml` for a full
-  // list of translations that can be overwritten:
-  // https://github.com/DPKit/klaro/blob/master/src/translations.yml
+  // Show the decline-all button on notice and modal.
+  hideDeclineAll: false,
 
-  // This is a list of third-party apps that Klaro will manage for you.
+  // Show the "Einstellungen" link on the notice banner.
+  hideLearnMore: false,
+
+  // Show services directly in the modal without collapsing them by purpose.
+  groupByPurpose: false,
+
+  // You can define the UI language directly here.
+  lang: "de",
+
+  purposeOrder: ["maps", "videos"],
+
+  translations: {
+    de: {
+      ok: "Alle akzeptieren",
+      decline: "Alle ablehnen",
+      acceptAll: "Alle akzeptieren",
+      acceptSelected: "Ausgewählte akzeptieren",
+      save: "Speichern",
+      consentNotice: {
+        description:
+          "Wir möchten externe Inhalte für {purposes} einbinden. Dabei werden Daten an Drittanbieter übertragen. Mehr Informationen finden Sie in unserer {privacyPolicy}. Sie können Ihre Einwilligung jederzeit ändern oder widerrufen.",
+        learnMore: "Einstellungen",
+        changeDescription:
+          "Seit Ihrem letzten Besuch gab es Änderungen bei den externen Diensten. Bitte aktualisieren Sie Ihre Auswahl.",
+      },
+      consentModal: {
+        title: "Cookie- & Datenschutzeinstellungen",
+        description:
+          "Hier können Sie festlegen, welche externen Dienste auf dieser Website geladen werden dürfen. Ohne Ihre Zustimmung werden diese Inhalte blockiert.",
+      },
+      purposes: {
+        maps: {
+          title: "Karten",
+        },
+        videos: {
+          title: "Videos",
+        },
+      },
+      googlemaps: {
+        title: "Google Maps",
+        description:
+          "Ermöglicht die Anzeige der interaktiven Streckenkarte von Google Maps (Google LLC).",
+      },
+      youtube: {
+        title: "YouTube",
+        description:
+          "Ermöglicht die Wiedergabe eingebetteter Videos von YouTube (Google LLC).",
+      },
+    },
+  },
+
+  // This is a list of third-party services that Klaro will manage for you.
   services: [
     {
-      purposes: ["performance"],
       name: "googlemaps",
       title: "Google Maps",
+      purposes: ["maps"],
+      default: false,
     },
-    // {
-    //   // Each app should have a unique (and short) name.
-    //   name: "googleAnalytics",
-    //   // If "default" is set to true, the app will be enabled by default
-    //   // Overwrites global "default" setting.
-    //   // We recommend leaving this to "false" for apps that collect
-    //   // personal information.
-    //   default: true,
-    //   // The title of you app as listed in the consent modal.
-    //   title: "Google Analytics",
-    //   // The purpose(s) of this app. Will be listed on the consent notice.
-    //   // Do not forget to add translations for all purposes you list here.
-    //   purposes: ["analytics"],
-    //   // A list of regex expressions or strings giving the names of
-    //   // cookies set by this app. If the user withdraws consent for a
-    //   // given app, Klaro will then automatically delete all matching
-    //   // cookies.
-    //   cookies: [
-    //     // you can also explicitly provide a path and a domain for
-    //     // a given cookie. This is necessary if you have apps that
-    //     // set cookies for a path that is not "/" or a domain that
-    //     // is not the current domain. If you do not set these values
-    //     // properly, the cookie can't be deleted by Klaro
-    //     // (there is no way to access the path or domain of a cookie in JS)
-    //     ["_ga", "_gat_gtag_UA-27838255-1", "_gid"], //for the production version
-    //   ],
-    //   // If "required" is set to true, Klaro will not allow this app to
-    //   // be disabled by the user.
-    //   required: false,
-    //   // If "optOut" is set to true, Klaro will load this app even before
-    //   // the user gave explicit consent.
-    //   // We recommend always leaving this "false".
-    //   optOut: false,
-    //   // If "onlyOnce" is set to true, the app will only be executed
-    //   // once regardless how often the user toggles it on and off.
-    //   onlyOnce: false,
-    // },
+    {
+      name: "youtube",
+      title: "YouTube",
+      purposes: ["videos"],
+      default: false,
+    },
   ],
 };
