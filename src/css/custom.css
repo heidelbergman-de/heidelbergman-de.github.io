@@ -107,3 +107,57 @@ img {
   width: auto;
   height: auto;
 }
+
+/* Klaro cookie banner & modal z-index and contrast polish */
+.klaro .cookie-notice:not(.cookie-modal-notice) {
+  z-index: 1999;
+}
+
+.klaro .cookie-modal {
+  z-index: 2000;
+}
+
+.klaro .cookie-modal a,
+.klaro .cookie-notice a {
+  color: #48dfb2;
+  text-decoration: underline;
+}
+
+.klaro .cookie-modal .cm-list-description {
+  color: #d0d0d0;
+}
+
+.klaro .cookie-modal .cm-modal .cm-footer .cm-powered-by a {
+  color: #a0a0a0;
+}
+
+.klaro .cookie-modal .cm-btn,
+.klaro .cookie-notice .cm-btn {
+  padding: 0.45em 0.9em;
+}
+
+/* Blocked third-party embed placeholder card */
+.klaro-blocked {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin: 1rem 0;
+  max-width: 640px;
+}
+
+.klaro-blocked__title {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.klaro-blocked__text {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.klaro-blocked__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}

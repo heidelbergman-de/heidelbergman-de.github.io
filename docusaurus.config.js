@@ -298,7 +298,7 @@ const config = {
               to: "/blog",
             },
             {
-              html: `<a class="footer__link-item" href="#" id="cookie-settings" onclick="return klaro.show();" >Cookie Settings</a>`,
+              html: `<a class="footer__link-item" href="#" id="cookie-settings" onclick="event.preventDefault(); if (window.klaro) { window.klaro.show(undefined, true); } return false;">Cookie-Einstellungen</a>`,
             },
           ],
         },
